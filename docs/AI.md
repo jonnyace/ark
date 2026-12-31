@@ -43,7 +43,7 @@ Checked on 2026-11-16 for the exact revision that is packed, not the model famil
   card metadata says `license: apache-2.0`, `base_model: Qwen/Qwen2.5-1.5B-Instruct`. Apache-2.0 allows redistribution
   with the licence and notices, so the pack ships `model/LICENSE` (same SHA-256) and the model card.
 - Same checks for `Qwen2.5-0.5B-Instruct-GGUF` @ `9217f5d…`. Not every size is Apache-2.0 (Qwen2.5-3B is not): check
-  each model and revision before packing. This is a licence reading, not legal advice.
+  each model and revision before packing.
 
 ## Measured on the test machine (Ryzen, 16 threads, 27 GiB RAM)
 - Native CPU (4 threads): load 1.0 s, first token 0.33 s, 52 tokens/s; typical answer 3–5 s. Grounded test: 7/7.
